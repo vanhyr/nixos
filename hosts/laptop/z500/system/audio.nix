@@ -10,6 +10,8 @@
     pulsemixer
     playerctl # mpris
     #alsa-utils # amixer
+    #pipewire.jack # new wrapper for jack (pw-jack)
+    pipewire
   ];
 
   services = {
@@ -27,7 +29,7 @@
         support32Bit = true;
       };
       pulse.enable = true;
-      jack.enable = true;
+      #jack.enable = true; # obsolete, now present at the pw-jack wrapper
       audio.enable = true;
       wireplumber = {
         enable = true;

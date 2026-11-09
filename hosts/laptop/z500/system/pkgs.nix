@@ -9,6 +9,7 @@
     compsize # real size for btrfs filesystems
 
     just
+    just-lsp
 
     fastfetch
     maxfetch

@@ -4,6 +4,7 @@
 }:
 {
   environment.systemPackages = with pkgs; [
-    brave
+    #brave
+    brave-origin
   ];
 }

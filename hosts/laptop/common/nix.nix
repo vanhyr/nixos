@@ -33,6 +33,7 @@
       problems.handlers = {
         nvidia-x11.broken = "warn"; # or "ignore"
         cups.broken = "warn";
+        "gtk+".broken = "warn"; # or "ignore" (temporal fix for onlyoffice)
       };
 
       # granular allowing of broken packages
