@@ -63,8 +63,10 @@ in
               # sops-nix
               #self.inputs.sops-nix.nixosModules.default
               self.inputs.sops-nix.nixosModules.sops
-              # autofirma-nix
+              # autofirma-nix (moved to home-manager)
               #self.inputs.autofirma-nix.nixosModules.default
+              # nixos-hardware (lenovo z500)
+              self.inputs.nixos-hardware.nixosModules.lenovo-ideapad-z510
               # home-manager
               self.inputs."home-manager${
                 lib.attrsets.attrByPath [ name ] "" nixpkgsMap
