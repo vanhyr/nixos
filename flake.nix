@@ -3,7 +3,8 @@
 
   inputs = {
 
-    nixpkgs.url = "nixpkgs/nixos-26.05";
+    #nixpkgs.url = "nixpkgs/nixos-26.05";
+    nixpkgs.url = "nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
 
     # chaotic-nyx -> provides the cachyos kernel and some bleeding edge packages (lto does not work)

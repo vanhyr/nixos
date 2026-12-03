@@ -5,7 +5,7 @@
   # Add widevine to helium
   # FIX -> Looks like copying contents from Brave (.config/BraveSoftware/Brave-Browser/WidevineCmd/) to Helium (.config/net.imput.helium/WidevineCmd) works for now
   # TODO -> Make the above using home-manager
-  nixpkgs.overlays = [
+  #nixpkgs.overlays = [
     #(final: prev: {
     #  widevine-cdm = prev.widevine-cdm.overrideAttrs (old: {
     #    src = final.fetchurl {
@@ -21,7 +21,7 @@
     #    '';
     #  });
     #})
-  ];
+    #];
 
   programs.helium = {
     enable = true;

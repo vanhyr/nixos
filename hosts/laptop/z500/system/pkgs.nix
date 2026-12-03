@@ -46,7 +46,8 @@
     # for btop?
     pciutils
     intel-gpu-tools
-    nvtopPackages.nvidia # not sure
+    #nvtopPackages.nvidia # not sure
+    nvtop # not sure
 
     #libsForQt5.qt5ct
     #libsForQt5.qtstyleplugin-kvantum # activate it with qt.style = kvantum
