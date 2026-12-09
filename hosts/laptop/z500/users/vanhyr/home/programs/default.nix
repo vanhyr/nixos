@@ -15,6 +15,7 @@
         "default.nix"
 
         "tailscale-systray.nix"
+        "luciole.nix"
       ];
 
       isValidNix =

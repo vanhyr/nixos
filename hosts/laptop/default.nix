@@ -17,6 +17,7 @@ let
     home-manager.users.vanhyr.imports = [
       ./z500/users/vanhyr/home/home.nix
       self.inputs.autofirma-nix.homeManagerModules.default
+      #self.inputs.luciole.homeModules.default
     ]
     ++ extraImports;
     home-manager.backupFileExtension = "hm-bak";
