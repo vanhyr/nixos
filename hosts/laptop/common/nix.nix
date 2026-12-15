@@ -14,7 +14,10 @@
       dates = [ "daily" ];
     };
     settings = {
-      use-xdg-base-directories = true;
+      cores = 0; # use all threads (default)
+      #cores = 8;
+      max-jobs = "auto"; # as many derivations as cores (auto)
+      #use-xdg-base-directories = true;
       experimental-features = [
         "nix-command"
         "flakes"
@@ -32,6 +35,7 @@
   };
   nixpkgs = {
     config = {
+      #enableParallelBuildingByDefault = true; # will rehash all builds, not using cache
       allowUnfree = true;
       #allowUnfreePredicate = (_:true); # TODO -> see how to integrate this
       nvidia.acceptLicense = true;
