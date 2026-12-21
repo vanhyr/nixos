@@ -77,6 +77,11 @@
     #  url = "github:noctalia-dev/luciole";
     #};
 
+    yapfast = {
+      url = "github:yapfast/yapfast";
+      #inputs.nixpkgs.follows = "nixpkgs";
+    };
+
   };
 
   outputs =

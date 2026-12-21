@@ -74,7 +74,8 @@ static const Rule rules[] = {
   { "scratch_term",               NULL,                 NULL,                               0,          1,          0,            0,        -1,       -1,6,60,60,     -1,             't' }, /* scratchpad terminal */
 	{ "scratch_thunar",             "thunar",             NULL,                               0,          1,          0,            1,        -1,       -1,6,80,80,     -1,             'e' }, /* scratchpad explorer (thunar) */
 	{ "scratch_btop",               NULL,                 NULL,                               0,          1,          0,            1,        -1,       -1,6,59,70,     -1,             'b' }, /* scratchpad btop */
-	{ "ZapZap",                     "zapzap",             NULL,                               0,          1,          0,            1,        -1,       -1,6,80,80,     -1,             'w' }, /* scratchpad whatsapp (zapzap) */
+	//{ "ZapZap",                     "zapzap",             NULL,                               0,          1,          0,            1,        -1,       -1,6,80,80,     -1,             'w' }, /* scratchpad whatsapp (zapzap) */
+	{ "zapfast",                    NULL,                 NULL,                               0,          1,          0,            1,        -1,       -1,6,80,80,     -1,             'w' }, /* scratchpad whatsapp (zapfast) */
 	//{ "WhatSie",                    "whatsie",            NULL,                               0,          1,          0,            1,        -1,       -1,6,80,80,     -1,             'w' }, /* scratchpad whatsapp (whatsie) */
 	{ "Todoist",                    "todoist",            NULL,                               0,          1,          0,            1,        -1,       -1,6,80,80,     -1,             'm' }, /* scratchpad todoist (todoist-electron)*/
 };
@@ -135,7 +136,8 @@ static const char *termcmd[]  = { "kitty", NULL };
 static const char *scratchtermcmd[] = {"t", "kitty", "--app-id", "scratch_term", NULL};
 static const char *scratchexplorercmd[] = {"e", "thunar", "--class=scratch_thunar", NULL};
 static const char *scratchbtopcmd[] = {"b", "kitty", "--app-id", "scratch_btop", "btop", NULL};
-static const char *scratchwhatsappcmd[] = {"w", "zapzap", NULL};
+//static const char *scratchwhatsappcmd[] = {"w", "zapzap", NULL};
+static const char *scratchwhatsappcmd[] = {"w", "zapfast", NULL};
 //static const char *scratchwhatsappcmd[] = {"w", "whatsie", NULL};
 static const char *scratchtodoistcmd[] = {"m", "todoist-electron", NULL};
 

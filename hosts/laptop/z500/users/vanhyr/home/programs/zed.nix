@@ -6,6 +6,7 @@
   home.packages = with pkgs; [
     nil
     nixd
+    alejandra
   ];
   programs.zed-editor = {
     enable = true;
