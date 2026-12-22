@@ -55,6 +55,10 @@ in
                   # nix-cachyos-kernel
                   #self.inputs.nix-cachyos-kernel.overlays.default # works
                   #self.inputs.nix-cachyos-kernel.overlays.pinned # doesn't work with nvidia-470-patched, can't use unfree (nixConfig is fixed on the repo and can't be changed)
+                  # yapfast
+                  (final: _: {
+                    yapfast = self.inputs.yapfast.packages.${final.stdenv.hostPlatform.system}.default;
+                  })
                 ];
               }
               # chaotic-nyx

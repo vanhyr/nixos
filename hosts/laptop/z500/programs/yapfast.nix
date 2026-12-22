@@ -1,10 +1,11 @@
 {
-  inputs,
+  #inputs,
   pkgs,
   ...
 }:
 {
-  environment.systemPackages = [
-    inputs.yapfast.packages.${pkgs.system}.default
+  environment.systemPackages = with pkgs; [
+    #inputs.yapfast.packages.${pkgs.stdenv.hostPlatform.system}.default
+    yapfast
   ];
 }
