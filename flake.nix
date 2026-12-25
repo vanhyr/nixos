@@ -82,6 +82,11 @@
       #inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    spotube-nix = {
+      url = "github:vanhyr/spotube-nix";
+      #inputs.nixpkgs.follows = "nixpkgs";
+    };
+
   };
 
   outputs =

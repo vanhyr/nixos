@@ -59,6 +59,7 @@ in
                   (final: _: {
                     yapfast = self.inputs.yapfast.packages.${final.stdenv.hostPlatform.system}.default;
                   })
+                  self.inputs.spotube-nix.overlays.default
                 ];
               }
               # chaotic-nyx
