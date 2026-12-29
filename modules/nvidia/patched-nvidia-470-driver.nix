@@ -4,7 +4,7 @@
   ...
 }:
 let
-  commit = "49f2ce2060338c09f93e4f482f0d4894277b2f95";
+  commit = "1e6ebfae6b99665fda1fbc65edd84898bc9baae0";
   joanbm-patches = "https://raw.githubusercontent.com/joanbm/nvidia-470xx-linux-mainline/${commit}/patches";
 
   # Disable objtool for propietary blobs (optional if you are compiling the kernel)
@@ -17,6 +17,12 @@ let
   patch-fix-clang = pkgs.fetchpatch {
     url = "${joanbm-patches}/nvidia-470xx-fix-clang.patch";
     hash = "sha256-qsDZ0RYOmlDlt/87p0mcTc5/BJktAlN/PczQPSoliZw=";
+    #stripLen = 1;
+    #extraPrefix = "kernel/";
+  };
+  patch-linux-6-15-followup = pkgs.fetchpatch {
+    url = "${joanbm-patches}/nvidia-470xx-fix-linux-6.15-followup.patch";
+    hash = "sha256-/lGMvu7/9IM/oyAmz8Z2sghszNcPWbG2njhCCI3fxnY=";
     #stripLen = 1;
     #extraPrefix = "kernel/";
   };
@@ -69,6 +75,24 @@ let
     #stripLen = 1;
     #extraPrefix = "kernel/";
   };
+  patch-linux-7-5-part1 = pkgs.fetchpatch {
+    url = "${joanbm-patches}/nvidia-470xx-fix-linux-7.5-part1.patch";
+    hash = "sha256-ycxIB725+JV0jPrM1a7muCtuzMTFG/H7yfaskKUR6F0=";
+    #stripLen = 1;
+    #extraPrefix = "kernel/";
+  };
+  patch-linux-7-5-part2 = pkgs.fetchpatch {
+    url = "${joanbm-patches}/nvidia-470xx-fix-linux-7.5-part2.patch";
+    hash = "sha256-ZSxuOzBVgi5tCBzES8ie2aIae4iH8qsHv25jon/3pZc=";
+    #stripLen = 1;
+    #extraPrefix = "kernel/";
+  };
+  patch-linux-7-5-part3 = pkgs.fetchpatch {
+    url = "${joanbm-patches}/nvidia-470xx-fix-linux-7.5-part3.patch";
+    hash = "sha256-6rgIuwVYPt+DaCfGmWgLWrLj08jXKLWb3Mkt9YfgFtE=";
+    #stripLen = 1;
+    #extraPrefix = "kernel/";
+  };
 
   baseDriver = config.boot.kernelPackages.nvidiaPackages.legacy_470;
 in
@@ -103,6 +127,7 @@ baseDriver.overrideAttrs (oldAttrs: {
   patches = (oldAttrs.patches or [ ]) ++ [
     #patch-disable-objtool-override # optional
     patch-fix-clang # optional (clang)
+    patch-linux-6-15-followup
     #patch-linux-6-19-part1 # patched upstream
     #patch-linux-6-19-part2 # patched upstream
     #patch-linux-7-0 # patched upstream
@@ -111,5 +136,8 @@ baseDriver.overrideAttrs (oldAttrs: {
     #patch-linux-7-2-part3 # patched upstream
     #patch-linux-7-3 # patched upstream
     patch-linux-7-4
+    patch-linux-7-5-part1
+    patch-linux-7-5-part2
+    patch-linux-7-5-part3
   ];
 })

@@ -3,7 +3,7 @@
   ...
 }:
 {
-  services.redshift = {
+  services.gammastep = {
     enable = true;
     tray = false;
 
