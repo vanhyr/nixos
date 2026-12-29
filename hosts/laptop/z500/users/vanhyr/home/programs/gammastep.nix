@@ -19,7 +19,7 @@
     };
 
     settings = {
-      redshift = {
+      general = {
         adjustment-method = "randr";
         brightness-day = 1.0;
         brightness-night = 1.0;
