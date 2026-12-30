@@ -14,7 +14,7 @@
       blacklist = [
         "default.nix"
 
-        "brave.nix" # TODO -> removed from nixpkgs, search for a fix
+        #"brave.nix" # TODO -> removed from nixpkgs, search for a fix
       ];
 
       isValidNix =

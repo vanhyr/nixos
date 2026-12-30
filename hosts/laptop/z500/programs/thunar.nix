@@ -22,7 +22,7 @@
 
     # for file extraction
     #file-roller
-    #xarchiver # TODO -> fix, broken, see (https://github.com/NixOS/nixpkgs/issues/607173)
+    xarchiver # fixed, see (https://github.com/NixOS/nixpkgs/issues/607173)
   ];
 
   programs = {
