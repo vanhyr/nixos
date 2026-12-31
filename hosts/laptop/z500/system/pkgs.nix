@@ -34,6 +34,8 @@
     xclip
     xsel
 
+    ripgrep
+
     duf
     #nitrogen
 
