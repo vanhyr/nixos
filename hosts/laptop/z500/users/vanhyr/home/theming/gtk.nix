@@ -1,6 +1,7 @@
 {
   pkgs,
   config,
+  lib,
   ...
 }:
 let
@@ -74,8 +75,8 @@ in
       name = gtk-theme-name;
     };
     iconTheme = {
-      package = gtk-icon-theme-pkg;
-      name = gtk-icon-theme-name;
+      package = lib.mkDefault gtk-icon-theme-pkg;
+      name = lib.mkDefault gtk-icon-theme-name;
     };
     #cursorTheme = {
     #  package = gtk-cursor-theme-pkg;

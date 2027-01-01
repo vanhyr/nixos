@@ -1,5 +1,6 @@
 {
   pkgs,
+  lib,
   ...
 }:
 {
@@ -59,11 +60,11 @@
       }
     ];
     userSettings = {
-      icon_theme = "Catppuccin Mocha";
+      icon_theme = lib.mkDefault "Catppuccin Mocha";
       theme = {
         mode = "system";
-        dark = "Catppuccin Mocha";
-        light = "Catppuccin Latte";
+        dark = lib.mkDefault "Catppuccin Mocha";
+        light = lib.mkDefault "Catppuccin Latte";
       };
       # theme_overrides = {
       #   "Catppuccin Mocha" = {

@@ -14,10 +14,10 @@
     wget
     #git
     eza
-    bat
+    #bat # managed by home-manager
     btop
     zoxide
-    delta
+    #delta # managed by home-manager
 
     zsh
     #fish

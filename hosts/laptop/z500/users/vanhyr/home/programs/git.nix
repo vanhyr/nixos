@@ -29,9 +29,9 @@
         all = "gitlab github";
       };
     };
-    includes = [
-      { path = "~/.config/delta/themes/catppuccin-mocha.gitconfig"; }
-      { path = "~/.config/delta/delta.gitconfig"; }
-    ];
+    #includes = [
+      #{ path = "~/.config/delta/themes/catppuccin-mocha.gitconfig"; }
+      #{ path = "~/.config/delta/delta.gitconfig"; }
+    #];
   };
 }

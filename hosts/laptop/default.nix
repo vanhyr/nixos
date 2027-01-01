@@ -14,12 +14,15 @@ let
       inherit (self) inputs;
       rootPath = self;
     };
-    home-manager.users.vanhyr.imports = [
-      ./z500/users/vanhyr/home/home.nix
-      self.inputs.autofirma-nix.homeManagerModules.default
-      #self.inputs.luciole.homeModules.default
-    ]
-    ++ extraImports;
+    home-manager.users.vanhyr = {
+      imports = [
+        ./z500/users/vanhyr/home/home.nix
+        self.inputs.autofirma-nix.homeManagerModules.default
+        #self.inputs.luciole.homeModules.default
+        self.inputs.catppuccin.homeModules.catppuccin
+      ]
+      ++ extraImports;
+    };
     home-manager.backupFileExtension = "hm-bak";
   };
 in
@@ -73,6 +76,9 @@ in
               #self.inputs.autofirma-nix.nixosModules.default
               # nixos-hardware (lenovo z500)
               self.inputs.nixos-hardware.nixosModules.lenovo-ideapad-z510
+              # catppuccin
+              self.inputs.catppuccin.nixosModules.catppuccin
+
               # home-manager
               self.inputs."home-manager${
                 lib.attrsets.attrByPath [ name ] "" nixpkgsMap

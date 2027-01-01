@@ -1,5 +1,6 @@
 {
   pkgs,
+  lib,
   ...
 }:
 let
@@ -15,9 +16,9 @@ in
 {
   home.pointerCursor = {
     enable = true;
-    package = gtk-cursor-theme-pkg;
-    name = gtk-cursor-theme-name;
-    size = gtk-cursor-theme-size;
+    package = lib.mkDefault gtk-cursor-theme-pkg;
+    name = lib.mkDefault gtk-cursor-theme-name;
+    size = lib.mkDefault gtk-cursor-theme-size;
     x11 = {
       enable = true;
     };
@@ -25,4 +26,5 @@ in
       enable = true;
     };
   };
+  xsession.enable = true; # TODO -> needed?
 }

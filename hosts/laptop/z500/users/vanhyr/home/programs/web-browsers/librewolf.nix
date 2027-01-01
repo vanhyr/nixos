@@ -14,6 +14,7 @@
     };
     profiles.default = {
       id = 0;
+      extensions.force = true;
     };
   };
 }
