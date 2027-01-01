@@ -5,7 +5,7 @@
 #/secrets
 #.direnv
 #.env
-#result
+result
 ##.terraform
 *.rej
 *.orig

@@ -21,6 +21,12 @@
       pull = {
         rebase = true;
       };
+      merge = {
+        conflictStyle = "diff3";
+      };
+      diff = {
+        colorMoved = "default";
+      };
       safe = {
         #directory = "/home/vanhyr/git/nixos";
         directory = "~/git/nixos";
