@@ -15,7 +15,7 @@
     #git
     eza
     #bat # managed by home-manager
-    btop
+    #btop # managed by home-manager
     zoxide
     #delta # managed by home-manager
 

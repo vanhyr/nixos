@@ -7,21 +7,11 @@
     autoEnable = false;
     flavor = "mocha";
     accent = "blue";
-
-    cache = {
-      enable = true;
-    };
-    cursors = {
-      enable = true;
-    };
-    fish = {
-      enable = true;
-    };
-    plymouth = {
-      enable = true;
-    };
-    tty = {
-      enable = true;
-    };
+    cache.enable = true;
+    # programs
+    cursors.enable = true;
+    fish.enable = true;
+    plymouth.enable = true;
+    tty.enable = true;
   };
 }
